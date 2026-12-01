@@ -22,7 +22,7 @@
     "systeminformation": "^5.8.0"
   },
   "devDependencies": {
-    "@iobroker/testing": "^2.0.2",
+    "@iobroker/testing": "^6.3.4",
     "@types/chai": "^4.2.21",
     "@types/chai-as-promised": "^7.1.4",
     "@types/gulp": "^4.0.9",
